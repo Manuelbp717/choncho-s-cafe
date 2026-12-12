@@ -15,20 +15,20 @@ h1{
     text-align: center;
     font-family: 'Sentient-Bold';
     font-size: 54px;
-    color: rgb(40, 79, 10);
+    color: rgb(43 29 13);
     padding: 10px;
 }
 
 h2{
     font-family: 'Sentient';
     font-size: 24px;
-    color: rgb(40, 79, 10);
+    color: rgb(43 29 13);
 }
 
 p{
    font-family: 'Sentient';
    font-size: 22px;
-   color: rgb(40, 79, 10); 
+   color: rgb(43 29 13); 
 }
 
 nav {
@@ -38,9 +38,9 @@ nav {
     justify-content: space-between;
     background: linear-gradient(
         90deg,
-        rgb(239 219 195) 0%,
+        rgb(239 219 195) 5%,
         rgb(145 119 94) 40%,
-        rgb(73 65 30) 100%
+        rgb(92 67 30) 100%
     );
     height: 90px;
     padding: 0 20px;
@@ -119,14 +119,15 @@ nav ul li a:hover {
         flex-direction: column;
         background: linear-gradient(
             90deg,
-            rgb(148, 167, 133) 10%,
-            rgb(81, 113, 55) 80%
+            rgb(239 219 195) 0%,
+            rgb(145 119 94) 90%
         );
         width: 50%; 
         height: auto;
         text-align: center;
         transition: left 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.55);
         z-index: 9;
+        border-radius: 10px;
     }
 
     nav ul li {
