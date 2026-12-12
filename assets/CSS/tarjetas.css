@@ -58,9 +58,10 @@ ul {
 }
 
 .titulo{
-    border: 5px solid;
+    /*border: 5px solid;
     border-color: rgb(43 29 13);
-    border-radius: 40px;
+    border-radius: 40px;*/
     width: 90%;
+    margin: 10px;
     text-align: left;
 }

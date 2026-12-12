@@ -8,26 +8,33 @@
     <title>Document</title>
 </head>
 <body>
-    <?php
+    <header>
+        <?php
         include "../utils/menu.php"    
-    ?>
-    <br><br>
-    <?php
-        include "../utils/clasicos.php"    
-    ?>
-    <br><br>
-    <?php
-        include "../utils/cold-brew.php"    
-    ?>
-    <br><br><?php
-        include "../utils/frios.php"    
-    ?>
-    <br><br><?php
-        include "../utils/chocolate.php"    
-    ?>
-    <br><br><?php
-        include "../utils/cafe-largo.php"    
-    ?>
-    <br><br>
+        ?>
+    </header>
+    <main>
+        <br>
+        <?php
+            include "../utils/clasicos.php"    
+        ?>
+        <br><br>
+        <?php
+            include "../utils/cold-brew.php"    
+        ?>
+        <br><br><?php
+            include "../utils/frios.php"    
+        ?>
+        <br><br><?php
+            include "../utils/chocolate.php"    
+        ?>
+        <br><br><?php
+            include "../utils/cafe-largo.php"    
+        ?>
+        <br>
+    </main>
+    <footer>
+        <p>Prueba</p>
+    </footer>
 </body>
 </html>

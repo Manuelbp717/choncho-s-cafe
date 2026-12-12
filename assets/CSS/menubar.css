@@ -6,39 +6,75 @@
     box-sizing: border-box;
 }
 
-html, body {
+@import url('../Fonts/DancingScript_Complete/Fonts/WEB/css/dancing-script.css');
+
+html{
   width: 100%;
   overflow-x: hidden;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+header {
+    height: 80px;
+    flex-shrink: 0;
+    background-color: #333;
+    color: white;
+}
+
+main {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+footer {
+    height: 80px;
+    text-align: right;
+    margin: 10px;
+    flex-shrink: 0;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
 h1{
     text-align: center;
-    font-family: 'Sentient-Bold';
+    font-family: 'DancingScript-Bold';
     font-size: 54px;
     color: rgb(43 29 13);
     padding: 10px;
 }
 
 h2{
-    font-family: 'Sentient';
-    font-size: 24px;
+    font-family: 'DancingScript-Variable', cursive;
+    font-size: 40px;
     color: rgb(43 29 13);
 }
 
 p{
-   font-family: 'Sentient';
+   font-family: 'DancingScript';
    font-size: 22px;
    color: rgb(43 29 13); 
 }
 
 nav {
-    font-family: 'Sentient-Regular';
+    font-family: 'DancingScript';
     display: flex;
     align-items: center;
     justify-content: space-between;
     background: linear-gradient(
         90deg,
-        rgb(239 219 195) 5%,
+        rgb(239 219 195) 15%,
         rgb(145 119 94) 40%,
         rgb(92 67 30) 100%
     );
