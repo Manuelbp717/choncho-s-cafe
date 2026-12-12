@@ -34,7 +34,23 @@
         <br>
     </main>
     <footer>
-        <p>Prueba</p>
+        <button onclick="agregarAlCarrito('Cappuccino', 55)">
+            Agregar al carrito
+        </button>
+
+        <script>
+            let carrito = [];
+
+            function agregarAlCarrito(nombre, precio) {
+
+                carrito.push({
+                    nombre: nombre,
+                    precio: precio
+                });
+
+                console.log(carrito);
+            }
+        </script>
     </footer>
 </body>
 </html>

@@ -7,8 +7,11 @@
             <li>
                 <div class="card">
                     <div class="card2">
-                        <input type="file" id="fileInput" name="archivo_pdf" accept="application/pdf" style="display: none;">
-                        <label for="fileInput">
+                        <input type="number"
+                        id="cantidad"
+                        value="1"
+                        min="1" style="display: none;">
+                        <label for="cantidad">
                             <img src="../../assets/IMG/01_expreso.png" alt="Subir PDF" class="img">
                         </label>
                     </div>
