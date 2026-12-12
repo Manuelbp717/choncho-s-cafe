@@ -1,0 +1,124 @@
+* {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px;
+            background: #f5f5f5;
+            color: #333;
+            font-family: Arial, sans-serif;
+        }
+
+        h1, h2 {
+            margin-top: 0;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: auto;
+        }
+
+        .filters {
+            display: flex;
+            gap: 15px;
+            align-items: end;
+            flex-wrap: wrap;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .filters label {
+            display: block;
+            margin-bottom: 7px;
+            font-size: 14px;
+        }
+
+        input, button {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+        }
+
+        button {
+            background: #634832;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,.04);
+        }
+
+        .card p {
+            color: #777;
+            margin: 0 0 10px;
+            font-size: 14px;
+        }
+
+        .card strong {
+            font-size: 25px;
+        }
+
+        .section {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 650px;
+        }
+
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        th {
+            background: #fafafa;
+        }
+
+        .empty {
+            color: #888;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 9px;
+            background: #f3e5d8;
+            color: #634832;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        @media(max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            .card strong {
+                font-size: 21px;
+            }
+        }

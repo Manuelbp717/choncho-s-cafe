@@ -15,42 +15,30 @@
     </header>
     <main>
         <br>
-        <?php
-            include "../utils/clasicos.php"    
-        ?>
-        <br><br>
-        <?php
-            include "../utils/cold-brew.php"    
-        ?>
-        <br><br><?php
-            include "../utils/frios.php"    
-        ?>
-        <br><br><?php
-            include "../utils/chocolate.php"    
-        ?>
-        <br><br><?php
-            include "../utils/cafe-largo.php"    
-        ?>
-        <br>
+        <form action="../../python/carrito.py" method="get">
+            <?php
+                include "../utils/clasicos.php"    
+            ?>
+            <br><br>
+            <?php
+                include "../utils/cold-brew.php"    
+            ?>
+            <br><br><?php
+                include "../utils/frios.php"    
+            ?>
+            <br><br><?php
+                include "../utils/chocolate.php"    
+            ?>
+            <br><br><?php
+                include "../utils/cafe-largo.php"    
+            ?>
+            <br>
     </main>
     <footer>
-        <button onclick="agregarAlCarrito('Cappuccino', 55)">
-            Agregar al carrito
+        <button type="submit">
+            Confirmar compra
         </button>
-
-        <script>
-            let carrito = [];
-
-            function agregarAlCarrito(nombre, precio) {
-
-                carrito.push({
-                    nombre: nombre,
-                    precio: precio
-                });
-
-                console.log(carrito);
-            }
-        </script>
+        </form>
     </footer>
 </body>
 </html>
