@@ -9,25 +9,20 @@
 </head>
 <body>
     <?php
-        include "../utils/menu.php";
+        
         include "../../config/consulta_metricas.php";   
     ?>
     <br>
-
-        <div class="container">
-
-            <h1>Dashboard de cafetería</h1>
-
+    <div class="container">
             <p>
                 Resumen del periodo:
                 <strong><?= e($startDate) ?></strong>
                 al
                 <strong><?= e($endDate) ?></strong>
             </p>
-
-            <!-- FILTROS -->
-
-            <form method="GET" class="filters">
+    
+        <!-- FILTROS -->
+        <form method="GET" class="filters">
 
                 <div>
                     <label for="inicio">Fecha inicial</label>
@@ -53,14 +48,11 @@
 
                 <button type="submit">Consultar</button>
 
-            </form>
+        </form>
 
-
-            <!-- MÉTRICAS -->
-
-            <h2>Métricas generales</h2>
-
-            <div class="metrics">
+        <!-- MÉTRICAS -->
+        <h2>Métricas generales</h2>
+        <div class="metrics">
 
                 <div class="card">
                     <p>Ventas totales</p>
@@ -97,12 +89,12 @@
                     <strong><?= number_format($wasteMetrics['waste_records']) ?></strong>
                 </div>
 
-            </div>
-
-
-            <!-- PRODUCTOS MÁS VENDIDOS -->
-
-            <div class="section">
+        </div>
+    </div>
+    <br>
+    <div class="container">
+        <!-- PRODUCTOS MÁS VENDIDOS -->
+        <div class="section">
 
                 <h2>Productos más vendidos</h2>
 
@@ -142,12 +134,10 @@
                     </tbody>
                 </table>
 
-            </div>
+        </div>
 
-
-            <!-- VENTAS DIARIAS -->
-
-            <div class="section">
+        <!-- VENTAS DIARIAS -->
+        <div class="section">
 
                 <h2>Ventas por día</h2>
 
@@ -187,12 +177,10 @@
                     </tbody>
                 </table>
 
-            </div>
+        </div>
 
-
-            <!-- HISTORIAL DE VENTAS -->
-
-            <div class="section">
+        <!-- HISTORIAL DE VENTAS -->
+        <div class="section">
 
                 <h2>Ventas recientes</h2>
 
@@ -247,12 +235,10 @@
                     </tbody>
                 </table>
 
-            </div>
+        </div>
 
-
-            <!-- MERMAS -->
-
-            <div class="section">
+        <!-- MERMAS -->
+        <div class="section">
 
                 <h2>Registro de mermas</h2>
 
@@ -315,9 +301,7 @@
                     </tbody>
                 </table>
 
-            </div>
-
         </div>
-
+    </div>                             
 </body>
 </html>

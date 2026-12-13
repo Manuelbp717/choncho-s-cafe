@@ -36,7 +36,25 @@
         </div>
         <div class="seleccion">
             <div id="Productos" class="contenido">
-                <p>primero</p>
+                <div class="formulario">
+                     <form action="" method="post">
+                        <label for=""> Nombre del producto</label>
+                        <input type="text" name="" id="">
+                        <label for=""> Descripción</label>
+                        <input type="text" name="" id="">
+                        <label for="">Ruta de imagen</label>
+                        <input type="text" name="" id="">
+                        <label for="">Precio</label>
+                        <input type="text" name="" id="">
+                        <button id="envio_datos" type="submit"> Registra Producto</button>
+                    </form>
+                </div>
+                <br><br>
+                <div class="tabla">
+                    <?php
+                        include "../request/tabla_productos.php"
+                    ?>
+                </div>
             </div>
             <div id="Inventario" class="contenido">
                 <p>pene</p>

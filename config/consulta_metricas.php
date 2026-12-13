@@ -2,7 +2,7 @@
 require_once __DIR__ . '.../bd_keys.php';
 
 // Se asume que $enlace es una conexión mysqli.
-mysqli_set_charset($enlace, "utf8mb4");
+//mysqli_set_charset($enlace, "utf8mb4");
 
 // ---------------------------------------------------------
 // FUNCIONES AUXILIARES
