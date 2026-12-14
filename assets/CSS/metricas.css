@@ -1,6 +1,7 @@
 .container {
     width: 90%;
     margin: auto;
+    padding: 4px;
 }
 
 .filters {
@@ -20,6 +21,12 @@
     font-size: 14px;
 }
 
+input{
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
 button {
   position: relative;
   background-color: #ffffff00;
@@ -29,7 +36,7 @@ button {
   z-index: 1;
   transition: all 0.3s ease-in-out;
   cursor: pointer;
-  width: 100%;
+  width: 40%;
   margin: auto;
 }
 

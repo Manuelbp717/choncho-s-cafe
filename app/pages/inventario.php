@@ -37,16 +37,19 @@
         <div class="seleccion">
             <div id="Productos" class="contenido">
                 <div class="formulario">
-                     <form action="" method="post">
-                        <label for=""> Nombre del producto</label>
-                        <input type="text" name="" id="">
-                        <label for=""> Descripción</label>
-                        <input type="text" name="" id="">
-                        <label for="">Ruta de imagen</label>
-                        <input type="text" name="" id="">
-                        <label for="">Precio</label>
-                        <input type="text" name="" id="">
-                        <button id="envio_datos" type="submit"> Registra Producto</button>
+                     <form action="../request/formulario_producto.php" method="post">
+                        <input placeholder="Nombre del producto" class="input" require type="text" name="" id="">
+                        
+                        <input placeholder="Descripción" class="input" require type="text" name="" id="">
+                        
+                        <input placeholder="Ruta de imagen" class="input" require type="text" name="" id="">
+                        
+                        <input placeholder="Precio" class="input" require type="text" name="" id="">
+
+                        <?php
+                        include "../utils/categoriaa.php";
+                        ?>
+                        <button id="envio_datos" type="submit" class="login-button"> Registra Producto</button>
                     </form>
                 </div>
                 <br><br>

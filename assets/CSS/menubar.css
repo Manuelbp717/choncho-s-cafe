@@ -8,16 +8,17 @@
 
 @import url('../Fonts/DancingScript_Complete/Fonts/WEB/css/dancing-script.css');
 
-html{
-  width: 100%;
-  overflow-x: hidden;
+html {
+    width: 100%;
+    overflow-x: hidden;
 }
 
 body {
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
 }
 
 header {
@@ -34,11 +35,12 @@ main {
 }
 
 footer {
-    height: 80px;
+    height: 20%;
     text-align: right;
-    margin: 10px;
+    width: 15%;
     flex-shrink: 0;
-    background-color: rgba(255, 255, 255, 0.5);
+    background-color: rgba(0, 0, 0, 0);
+    border: 1px red solid;
 }
 
 button{

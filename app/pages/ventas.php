@@ -16,10 +16,12 @@
     <main>
         <br>
         <form action="../../python/carrito.py" method="get">
+            <!--
             <?php
                 include "../utils/clasicos.php"    
             ?>
             <br><br>
+            
             <?php
                 include "../utils/cold-brew.php"    
             ?>
@@ -28,7 +30,7 @@
             ?>
             <br><br><?php
                 include "../utils/chocolate.php"    
-            ?>
+            ?>-->
             <br><br><?php
                 include "../utils/cafe-largo.php"    
             ?>

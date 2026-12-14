@@ -74,7 +74,6 @@
 }
 
 .seleccion{
-    border: 1px solid lightgreen;
     width: 70%;
     height: 100%;
     margin: 10px;
@@ -86,4 +85,66 @@
 
 #Productos {
     display: block;
+}
+
+.formulario{
+  margin: auto;
+  padding: 5px;
+  width: 60%;
+}
+
+.formulario .input {
+  width: 100%;
+  background: white;
+  border: none;
+  padding: 15px 20px;
+  border-radius: 20px;
+  margin-top: 15px;
+  box-shadow: #977F66 0px 10px 10px -5px;
+  border-inline: 2px solid transparent;
+}
+
+.formulario .input::-moz-placeholder {
+  color: rgb(170, 170, 170);
+}
+
+.formulario .input::placeholder {
+  color: rgb(170, 170, 170);
+}
+
+.color{
+  color: rgb(170, 170, 170);
+}
+
+.formulario .input:focus {
+  outline: none;
+  border-inline: 2px solid #58502B;
+}
+
+.formulario .login-button {
+  display: block;
+  width: 100%;
+  font-weight: bold;
+  background: linear-gradient(
+    45deg,
+    rgb(92 67 30) 0%,
+    rgb(145 119 94) 100%
+  );
+  color: white;
+  padding-block: 15px;
+  margin: 20px auto;
+  border-radius: 20px;
+  box-shadow: rgba(239, 219, 195, 0.8784313725) 0px 20px 10px -15px;
+  border: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.formulario .login-button:hover {
+  transform: scale(1.03);
+  box-shadow: rgba(145, 119, 94, 0.8784313725) 0px 23px 10px -20px;
+}
+
+.formulario .login-button:active {
+  transform: scale(0.95);
+  box-shadow: rgba(145, 119, 94, 0.8784313725) 0px 15px 10px -10px;
 }
