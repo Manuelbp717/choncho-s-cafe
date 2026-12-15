@@ -14,7 +14,7 @@ if ($result) {
 ?>
 
 <select name="category_id" id="category" required class="input">
-    <option value="" clase="color">Selecciona una categoría</option>
+    <option value="" >Selecciona una categoría</option>
 
     <?php foreach ($categories as $category): ?>
         <option value="<?= htmlspecialchars($category['id']) ?>">

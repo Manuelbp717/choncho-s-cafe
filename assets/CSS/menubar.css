@@ -34,15 +34,6 @@ main {
     padding: 20px;
 }
 
-footer {
-    height: 20%;
-    text-align: right;
-    width: 15%;
-    flex-shrink: 0;
-    background-color: rgba(0, 0, 0, 0);
-    border: 1px red solid;
-}
-
 button{
     font-family: 'DancingScript-Bold', cursive;
     font-size: 22px;

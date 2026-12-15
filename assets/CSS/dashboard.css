@@ -83,7 +83,7 @@
     display: none;
 }
 
-#Productos {
+#Eliminados {
     display: block;
 }
 
@@ -102,6 +102,12 @@
   margin-top: 15px;
   box-shadow: #977F66 0px 10px 10px -5px;
   border-inline: 2px solid transparent;
+}
+
+.label{
+  color: rgb(170, 170, 170);
+  padding-left: 1px;
+  padding-right: 120px;
 }
 
 .formulario .input::-moz-placeholder {
