@@ -69,17 +69,9 @@
 
                                         <form method="POST">
 
-                                            <input
-                                                type="hidden"
-                                                name="action"
-                                                value="agregar"
-                                            >
+                                            <input type="hidden" name="action" value="agregar">
 
-                                            <input
-                                                type="hidden"
-                                                name="product_id"
-                                                value="<?= (int)$producto['id'] ?>"
-                                            >
+                                            <input type="hidden" name="product_id" value="<?= (int)$producto['id'] ?>">
 
                                             <button type="submit" class="img">
                                                 <img src="<?= htmlspecialchars($producto['image']) ?>" alt="<?= htmlspecialchars($producto['name']) ?>">
@@ -98,8 +90,8 @@
                     </ul>
                     <br>
                 </div>
+                <br>
             <?php endforeach; ?>
-            
         </div>
 
 
@@ -121,9 +113,9 @@
 
                         <li class="producto">
 
-                            <h3>
+                            <h2>
                                 <?= htmlspecialchars($item['name']) ?>
-                            </h3>
+                            </h2>
 
                             <p>
                                 Precio:
@@ -140,25 +132,11 @@
 
                             <form method="POST">
 
-                                <input
-                                    type="hidden"
-                                    name="action"
-                                    value="actualizar"
-                                >
+                                <input type="hidden" name="action" value="actualizar">
 
-                                <input
-                                    type="hidden"
-                                    name="product_id"
-                                    value="<?= $item['id'] ?>"
-                                >
+                                <input type="hidden" name="product_id" value="<?= $item['id'] ?>">
 
-                                <input
-                                    type="number"
-                                    name="cantidad"
-                                    min="0"
-                                    value="<?= $item['quantity'] ?>"
-                                    class="element"
-                                    >
+                                <input type="number" name="cantidad" min="0" value="<?= $item['quantity'] ?>" class="elemento">
 
                                 <button type="submit" class="element">
                                     Actualizar
@@ -166,22 +144,13 @@
 
                             </form>
 
-
                             <!-- ELIMINAR PRODUCTO -->
 
                             <form method="POST">
 
-                                <input
-                                    type="hidden"
-                                    name="action"
-                                    value="eliminar"
-                                >
+                                <input type="hidden" name="action" value="eliminar">
 
-                                <input
-                                    type="hidden"
-                                    name="product_id"
-                                    value="<?= $item['id'] ?>"
-                                >
+                                <input type="hidden" name="product_id" value="<?= $item['id'] ?>">
 
                                 <button type="submit" class="element">
                                     Eliminar
@@ -195,22 +164,18 @@
 
                 </ul>
 
-
-                <h3>
+                <br><br>            
+                <h2>
                     Total:
                     $<?= number_format($total_carrito, 2) ?>
-                </h3>
-
+                </h2>
+                <br>
 
                 <!-- VACIAR CARRITO -->
 
                 <form method="POST">
 
-                    <input
-                        type="hidden"
-                        name="action"
-                        value="vaciar"
-                    >
+                    <input type="hidden" name="action" value="vaciar">
 
                     <button type="submit" class="element"> 
                         Vaciar carrito
@@ -225,48 +190,32 @@
 
                 <form method="POST">
 
-                    <input
-                        type="hidden"
-                        name="action"
-                        value="vender"
-                    >
+                    <input type="hidden" name="action" value="vender">
 
 
-                    <label>Sucursal:</label>
+                    <label class="seleccion_label">Sucursal:</label>
 
-                    <select name="location_id" required class="element">
+                    <select name="location_id" required class="elemento">
 
                         <option value="">
                             Selecciona una sucursal
                         </option>
-
                         <?php foreach ($sucursales as $sucursal): ?>
-
                             <option value="<?= $sucursal['id'] ?>">
-
                                 <?= htmlspecialchars($sucursal['name']) ?>
-
                             </option>
-
                         <?php endforeach; ?>
 
                     </select>
 
-
                     <br><br>
 
-                    <label>Método de pago:</label>
-
-                    <select name="payment_method" required class="element">
-
+                    <label class="seleccion_label">Método de pago:</label>
+                    <select name="payment_method" required class="elemento">
                         <option value="CASH">Efectivo</option>
-
                         <option value="CARD">Tarjeta</option>
-
                         <option value="TRANSFER">Transferencia</option>
-
                         <option value="OTHER">Otro</option>
-
                     </select>
 
 
@@ -283,7 +232,7 @@
         </div>
 
     </div>
-
+    <br><br>
     </main>
 
 </body>

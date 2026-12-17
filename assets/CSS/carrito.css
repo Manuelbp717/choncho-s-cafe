@@ -1,4 +1,9 @@
+.carrito{
+  text-align: center;
+}
+
 .carrito .producto{
+  text-align: center;
  cursor: pointer;
  width: 190px;
  height: 254px;
@@ -15,6 +20,7 @@
 
 .element {
   position: relative;
+  font-size: 18px;
   background-color: #ffffff00;
   border: none;
   width: 60%;

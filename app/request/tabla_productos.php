@@ -9,11 +9,10 @@
                 echo '<table class="tabla">';
                 echo "<thead>
                     <tr>
-                        <th>Matricula</th>
                         <th>Nombre</th>
-                        <th>Apellido</th>
-                        <th>Turno</th>
-                        <th>Rol</th>
+                        <th>Descripcion</th>
+                        <th>Precio</th>
+                        <th>Categoria</th>
                         <th>Opciones</th>
                     </tr>
                     </thead>";
@@ -24,16 +23,12 @@
                     echo "<td>" . $fila['description'] . "</td>";
                     echo "<td>" . $fila['price'] .' '. $fila['active'] . "</td>";
                     echo "<td>" . $fila['category_id'] . "</td>";
-                    echo "<td>" . $fila['id'] . "</td>";
                     echo "<td>
                         <button class='tbutton' id='der_bt' onclick=\"location.href='modificar_medico.php?editar=" . $fila['name'] . "'\">
-                            <img src='../../asset/IMG/edit_icon.png' alt='Editar'>
-                        </button>
-                        <button class='tbutton' id='der_bt' onclick=\"location.href='../request/reset_password.php?resetear=" . $fila['name'] . "'\">
-                            <img src='../../asset/IMG/reset_icon.png' alt='Editar'>
+                            <img src='../../assets/IMG/edit.png' alt='Editar'>
                         </button>
                         <button class='tbutton' id='izq_bt' onclick=\"location.href='../request/eliminar_medico.php?eliminar=" . $fila['name'] . "'\">
-                            <img src='../../asset/IMG/delete_icon.png' alt='Eliminar'>
+                            <img src='../../assets/IMG/delete.png' alt='Eliminar'>
                         </button>
                     </td>";
                     echo "</tr></tbody>";
@@ -41,8 +36,7 @@
 
                 echo "</table>";
             } else {
-                echo "No se encontraron médicos en la base de datos.";
+                echo "No se encontraron productos en la base de datos.";
             }
 
-            mysqli_close($enlace);
             ?>

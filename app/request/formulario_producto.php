@@ -121,7 +121,6 @@ if ($stmt->execute()) {
 }
 
 $stmt->close();
-$enlace->close();
 
 ?>
 

@@ -70,3 +70,34 @@ ul {
     margin: 10px;
     text-align: left;
 }
+
+.seleccion_label{
+    font-family: 'DancingScript-Variable', cursive;
+    font-size: 26px;
+    margin-left: 10px;
+    padding-right: 10px;
+}
+
+.elemento  {
+  width: 40%;
+  background: white;
+  border: none;
+  padding: 15px 20px;
+  border-radius: 20px;
+  margin-top: 15px;
+  box-shadow: #977F66 0px 10px 10px -5px;
+  border-inline: 2px solid transparent;
+}
+
+.elemento::-moz-placeholder {
+  color: rgb(170, 170, 170);
+}
+
+.elemento::placeholder {
+  color: rgb(170, 170, 170);
+}
+
+.elemento:focus {
+  outline: none;
+  border-inline: 2px solid #58502B;
+}

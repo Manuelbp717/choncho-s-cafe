@@ -13,30 +13,77 @@
     ?>
     <br>
     <div class="pantallainicio">
+        <?php
+        include "../utils/visualizar_cafe.php";
+        ?>
+
         <div class="recordatorio">
-            <h2>Choncho's coffee bar</h2>
-            <br><br>
-            <div class="loader">
-                <div class="container">
-                <div class="coffee-header">
-                    <div class="coffee-header__buttons coffee-header__button-one"></div>
-                    <div class="coffee-header__buttons coffee-header__button-two"></div>
-                    <div class="coffee-header__display"></div>
-                    <div class="coffee-header__details"></div>
+
+            <div class="recordatorio-contenido">
+
+                <h2>Choncho's coffee bar</h2>
+
+                <div class="loader">
+                    <div class="container">
+                        <div class="coffee-header">
+                            <div class="coffee-header__buttons coffee-header__button-one"></div>
+                            <div class="coffee-header__buttons coffee-header__button-two"></div>
+                            <div class="coffee-header__display"></div>
+                            <div class="coffee-header__details"></div>
+                        </div>
+
+                        <div class="coffee-medium">
+                            <div class="coffe-medium__exit"></div>
+                            <div class="coffee-medium__arm"></div>
+                            <div class="coffee-medium__liquid"></div>
+                            <div class="coffee-medium__smoke coffee-medium__smoke-one"></div>
+                            <div class="coffee-medium__smoke coffee-medium__smoke-two"></div>
+                            <div class="coffee-medium__smoke coffee-medium__smoke-three"></div>
+                            <div class="coffee-medium__smoke coffee-medium__smoke-for"></div>
+                            <div class="coffee-medium__cup"></div>
+                        </div>
+
+                        <div class="coffee-footer"></div>
+                    </div>
                 </div>
-                <div class="coffee-medium">
-                    <div class="coffe-medium__exit"></div>
-                    <div class="coffee-medium__arm"></div>
-                    <div class="coffee-medium__liquid"></div>
-                    <div class="coffee-medium__smoke coffee-medium__smoke-one"></div>
-                    <div class="coffee-medium__smoke coffee-medium__smoke-two"></div>
-                    <div class="coffee-medium__smoke coffee-medium__smoke-three"></div>
-                    <div class="coffee-medium__smoke coffee-medium__smoke-for"></div>
-                    <div class="coffee-medium__cup"></div>
+
+                <div class="indicador-cafe">
+
+                    <?php if ($cafe): ?>
+
+                        <div class="indicador-cabecera">
+                            <span>Café disponible</span>
+
+                            <span class="cantidad-cafe">
+                                <?= number_format($stock, 2) ?> g
+                            </span>
+                        </div>
+
+                        <div class="barra-fondo">
+                            <div
+                                class="barra-progreso <?= $color ?>"
+                                style="width: <?= $porcentaje ?>%;"
+                            ></div>
+                        </div>
+
+                        <div class="indicador-pie">
+                            <span><?= htmlspecialchars($cafe['item_name']) ?></span>
+
+                            <span>
+                                <?= $stock <= 25 ? 'Stock bajo' : 'Stock normal' ?>
+                            </span>
+                        </div>
+
+                    <?php else: ?>
+
+                        <p>No se encontró el insumo de café en gramos.</p>
+
+                    <?php endif; ?>
+
                 </div>
-                <div class="coffee-footer"></div>
-                </div>
+
             </div>
+
         </div>
         <div class="juego">
             <div class="game-container">
