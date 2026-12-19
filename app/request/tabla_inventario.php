@@ -49,8 +49,6 @@ if (mysqli_num_rows($resultado) > 0) {
 
     while ($fila = mysqli_fetch_assoc($resultado)) {
 
-        $id = (int)$fila['inventory_item_id'];
-
         echo "<tr>";
 
         echo "<td>" . htmlspecialchars($fila['item_name']) . "</td>";
@@ -83,15 +81,9 @@ if (mysqli_num_rows($resultado) > 0) {
 
         echo "
             <td>
-                <button class='tbutton'
-                    onclick=\"location.href='modificar_insumo.php?editar=$id'\">
-                    <img src='../../assets/IMG/edit.png' alt='Editar'>
-                </button>
-
-                <button class='tbutton'
-                    onclick=\"location.href='detalle_inventario.php?id=$id'\">
-                    <img src='../../assets/IMG/delete.png' alt='Ver'>
-                </button>
+                <a class='tbutton' id='izq_bt' href='../updates/eliminar_insumos.php?eliminar=" . (int)$fila['inventory_item_id'] . "'>
+                    <img src='../../assets/IMG/delete.png' alt='Eliminar'>
+                </a>
             </td>
         ";
 

@@ -2,7 +2,7 @@
             include "../../config/bd_keys.php";
 
             // Consulta excluyendo la columna contraseña
-            $consulta = "SELECT id, category_id, name, description, price, active FROM products Order by id";
+            $consulta = "SELECT id, category_id, name, description, price, active FROM products WHERE active = 1 Order by id";
             $resultado = mysqli_query($enlace, $consulta);
 
             if (mysqli_num_rows($resultado) > 0) {
@@ -24,12 +24,13 @@
                     echo "<td>" . $fila['price'] .' '. $fila['active'] . "</td>";
                     echo "<td>" . $fila['category_id'] . "</td>";
                     echo "<td>
-                        <button class='tbutton' id='der_bt' onclick=\"location.href='modificar_medico.php?editar=" . $fila['name'] . "'\">
+                        <a class='tbutton' id='der_bt' href='../updates/modificar_producto.php?editar=" . (int)$fila['id'] . "'>
                             <img src='../../assets/IMG/edit.png' alt='Editar'>
-                        </button>
-                        <button class='tbutton' id='izq_bt' onclick=\"location.href='../request/eliminar_medico.php?eliminar=" . $fila['name'] . "'\">
+                        </a>
+
+                        <a class='tbutton' id='izq_bt' href='../updates/eliminar_producto.php?eliminar=" . (int)$fila['id'] . "'>
                             <img src='../../assets/IMG/delete.png' alt='Eliminar'>
-                        </button>
+                        </a>
                     </td>";
                     echo "</tr></tbody>";
                 }

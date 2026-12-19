@@ -3,7 +3,7 @@ require_once "../../config/bd_keys.php";
 
 $consulta = "
     SELECT
-        p.id,
+        p.id AS producto_id,
         s.name AS supplier_name,
         l.name AS location_name,
         p.purchase_date,
@@ -48,8 +48,6 @@ if (mysqli_num_rows($resultado) > 0) {
 
     while ($fila = mysqli_fetch_assoc($resultado)) {
 
-        $id = (int)$fila['id'];
-
         echo "<tr>";
 
         echo "<td>" . htmlspecialchars($fila['supplier_name']) . "</td>";
@@ -64,13 +62,9 @@ if (mysqli_num_rows($resultado) > 0) {
 
         echo "
             <td>
-                <button class='tbutton' onclick=\"location.href='detalle_compra.php?id=$id'\">
-                    <img src='../../assets/IMG/delete.png' alt='Ver compra'>
-                </button>
-
-                <button class='tbutton' onclick=\"location.href='modificar_compra.php?editar=$id'\">
-                    <img src='../../assets/IMG/edit.png' alt='Editar'>
-                </button>
+                <a class='tbutton' id='izq_bt' href='../updates/eliminar_compra.php?eliminar=" . (int)$fila['producto_id'] . "'>
+                    <img src='../../assets/IMG/delete.png' alt='Eliminar'>
+                </a>
             </td>
         ";
 

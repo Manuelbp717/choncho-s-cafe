@@ -9,29 +9,28 @@
 }
 
 .recordatorio{
-    width: 400px;
-    height: 100%;
-    margin-left: 10px ;
+    width: 50%;
+    margin-left: 10px;
     position: relative;
-
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
+.loader{
+}
+
 .recordatorio h2{
-    margin-bottom: 130%;
+    margin-bottom: 95%;
 }
 
 .juego{
     flex: 1;
-    height: 100%;
+    height: 80%;
     display: flex;
     justify-content: center;
     align-items: center;
-}
-
-.loader {
+    max-width: 80%;
 }
 
 .container {
@@ -40,7 +39,6 @@
   position: absolute;
   top: calc(50% - 140px);
   left: calc(50% - 150px);
-  margin-left: 35%;
 }
 
 .coffee-header {

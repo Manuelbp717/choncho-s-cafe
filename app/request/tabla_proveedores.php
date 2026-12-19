@@ -10,6 +10,7 @@ $consulta = "
         address,
         active
     FROM suppliers
+    WHERE active = 1
     ORDER BY id DESC
 ";
 
@@ -39,8 +40,6 @@ if (mysqli_num_rows($resultado) > 0) {
 
     while ($fila = mysqli_fetch_assoc($resultado)) {
 
-        $id = (int)$fila['id'];
-
         echo "<tr>";
 
         echo "<td>" . htmlspecialchars($fila['name']) . "</td>";
@@ -52,13 +51,9 @@ if (mysqli_num_rows($resultado) > 0) {
 
         echo "
             <td>
-                <button class='tbutton' onclick=\"location.href='modificar_proveedor.php?editar=$id'\">
-                    <img src='../../assets/IMG/edit.png' alt='Editar'>
-                </button>
-
-                <button class='tbutton' onclick=\"location.href='../request/eliminar_proveedor.php?eliminar=$id'\">
+                <a class='tbutton' id='izq_bt' href='../updates/eliminar_proveedores.php?eliminar=" . (int)$fila['id'] . "'>
                     <img src='../../assets/IMG/delete.png' alt='Eliminar'>
-                </button>
+                </a>
             </td>
         ";
 

@@ -40,19 +40,25 @@
                         ?>
                         <br><br><br>
                         <label for="imagen" class="input label">
-                            <span id="texto-imagen" class="label">Seleccionar imagen</span>
-                            <input  require type="file" accept="image/jpeg,image/png,image/webp,image/gif" name="imagen" id="imagen" style="display: none;">
+                            <span id="texto_imagen" class="label">
+                                Seleccionar imagen
+                            </span>
+                            <input  require type="file" 
+                            accept="image/jpeg,image/png,image/webp,image/gif" 
+                            name="imagen" id="imagen" style="display: none;">
                         </label>
                         <script>
-                            inputImagen.addEventListener("change", function () {
+                            document.getElementById('imagen').addEventListener('change', function() {
 
-                                if (this.files.length > 0) {
-                                    textoImagen.textContent = this.files[0].name;
-                                } else {
-                                    textoImagen.textContent = "Seleccionar imagen";
-                                }
+                            const texto = document.getElementById('texto_imagen');
 
-                            });
+                            if (this.files.length > 0) {
+                                texto.textContent = "Archivo cargado: " + this.files[0].name;
+                            } else {
+                                texto.textContent = "Seleccionar imagen nueva";
+                            }
+
+                        });
                         </script>
                         <br><br>
                         <button id="envio_datos" type="submit" class="login-button"> Registra Producto</button>
